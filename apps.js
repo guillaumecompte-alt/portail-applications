@@ -8,6 +8,15 @@
  */
 window.PORTAL_APPS = [
   {
+    id: "calendrier-de-noel",
+    name: "Calendrier de l'Avent",
+    description: "Un calendrier de l'Avent à projeter en classe : chaque jour une énigme mathématique, des lettres et des indices à collecter, puis le coffre de Noël à ouvrir avec les mots de passe.",
+    url: "https://calendrierdenoel.outilotheque.fr/",
+    category: "Éducation",
+    icon: "calendar",
+    accent: "#ff777f"
+  },
+  {
     id: "flashcards",
     name: "Flashcards",
     description: "Crée des cartes question / réponse par classe et par chapitre, puis partage-les avec un lien court ou un QR code : les élèves révisent sur téléphone ou tablette et revoient leurs erreurs.",
