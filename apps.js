@@ -8,6 +8,15 @@
  */
 window.PORTAL_APPS = [
   {
+    id: "calcul-litteral",
+    name: "Calcul littéral",
+    description: "Entraîne-toi sur téléphone à réduire, développer et factoriser avec un pavé de saisie adapté (x², y², parenthèses…) : 8 questions renouvelées à chaque session, 4 niveaux et une note sur 20 à la fin.",
+    url: "https://calcul.outilotheque.fr/",
+    category: "Éducation",
+    icon: "calculator",
+    accent: "#78b7ff"
+  },
+  {
     id: "calendrier-de-noel",
     name: "Calendrier de l'Avent",
     description: "Un calendrier de l'Avent à projeter en classe : chaque jour une énigme mathématique, des lettres et des indices à collecter, puis le coffre de Noël à ouvrir avec les mots de passe.",

@@ -4,6 +4,7 @@ Portail statique en HTML/CSS/JavaScript, prêt à être publié sur Cloudflare P
 
 ## Applications déjà renseignées
 
+- Calcul littéral — `https://calcul.outilotheque.fr/`
 - Calendrier de l'Avent — `https://calendrierdenoel.outilotheque.fr/`
 - Flashcards — `https://flashcards.outilotheque.fr/`
 - Dérouleur de cercle — `https://derouleurdecercle.outilotheque.fr/`
