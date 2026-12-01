@@ -12,6 +12,7 @@ window.PORTAL_APPS = [
     name: "Calcul littéral",
     description: "Entraîne-toi sur téléphone à réduire, développer et factoriser avec un pavé de saisie adapté (x², y², parenthèses…) : 8 questions renouvelées à chaque session, 4 niveaux et une note sur 20 à la fin.",
     url: "https://calcul.outilotheque.fr/",
+    folder: "maths",
     category: "Éducation",
     icon: "calculator",
     accent: "#78b7ff"
@@ -21,6 +22,7 @@ window.PORTAL_APPS = [
     name: "Calendrier de l'Avent",
     description: "Un calendrier de l'Avent à projeter en classe : chaque jour une énigme mathématique, des lettres et des indices à collecter, puis le coffre de Noël à ouvrir avec les mots de passe.",
     url: "https://calendrierdenoel.outilotheque.fr/",
+    folder: "maths",
     category: "Éducation",
     icon: "calendar",
     accent: "#ff777f"
@@ -39,6 +41,7 @@ window.PORTAL_APPS = [
     name: "Dérouleur de cercle",
     description: "Fais rouler un cercle le long d'une règle graduée et mesure la longueur d'un tour complet : on découvre que la circonférence vaut π × diamètre. Export PDF des fiches élève et corrigé.",
     url: "https://derouleurdecercle.outilotheque.fr/",
+    folder: "maths",
     category: "Éducation",
     icon: "wheel",
     accent: "#ffbd73"
@@ -48,6 +51,7 @@ window.PORTAL_APPS = [
     name: "Cercle parfait",
     description: "Trace un cercle au doigt ou à la souris autour du point central : l'outil calcule ta précision en pourcentage et garde ton meilleur score.",
     url: "https://cercleparfait.outilotheque.fr/",
+    folder: "maths",
     category: "Éducation",
     icon: "circle",
     accent: "#ff9ad5"
@@ -57,6 +61,7 @@ window.PORTAL_APPS = [
     name: "La course sans gagnant",
     description: "Fais arriver 3 voiturettes en même temps en réglant leurs délais ou leurs positions de départ : une animation pour travailler la vitesse et la proportionnalité.",
     url: "https://coursesansgagnant.outilotheque.fr/",
+    folder: "maths",
     category: "Éducation",
     icon: "car",
     accent: "#8fd16a"
@@ -84,6 +89,7 @@ window.PORTAL_APPS = [
     name: "Relatifs pour tous",
     description: "Entraîne-toi en calcul avec des exercices d'addition, de soustraction, de multiplication et de division.",
     url: "https://relatifs.outilotheque.fr/",
+    folder: "maths",
     category: "Éducation",
     icon: "calculator",
     accent: "#67d9c3"
@@ -111,6 +117,7 @@ window.PORTAL_APPS = [
     name: "Multiflip",
     description: "Révise les tables de 3 à 9 avec des cartes interactives : multiplications, facteur manquant et décompositions.",
     url: "https://multiflip.outilotheque.fr/",
+    folder: "maths",
     category: "Éducation",
     icon: "calculator",
     accent: "#a89bff"
@@ -138,8 +145,20 @@ window.PORTAL_APPS = [
     name: "Le compte est bon",
     description: "Entraîne-toi au calcul mental en trouvant les opérations qui permettent d’atteindre le nombre cible.",
     url: "https://compteestbon.outilotheque.fr/",
+    folder: "maths",
     category: "Éducation",
     icon: "calculator",
     accent: "#ffbd73"
+  }
+];
+
+// Dossiers affichés sur la page d'accueil. Une application y est rangée avec `folder: "<id>"`.
+window.PORTAL_FOLDERS = [
+  {
+    id: "maths",
+    name: "Maths",
+    description: "Calcul, géométrie, nombres relatifs, tables de multiplication, défis… tous les outils pour la classe de mathématiques.",
+    icon: "folder",
+    accent: "#7dcbdf"
   }
 ];

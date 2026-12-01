@@ -143,3 +143,24 @@ h2 span { color: #737f9f; font-size: 11px; font-weight: 600; letter-spacing: .08
   .hero-avatar-wrap { width: 84px; }
   .hero h1 { font-size: 29px; }
 }
+
+/* Dossiers (ex. « Maths ») : une carte sur l'accueil qui ouvre la liste de ses applications. */
+.apps-section { scroll-margin-top: 16px; }
+.folder-card { text-decoration: none; color: inherit; cursor: pointer;
+  background: linear-gradient(145deg, color-mix(in srgb, var(--card-accent) 10%, rgba(25,33,57,.94)), rgba(15,21,39,.94)); }
+.folder-card::after { content: ""; position: absolute; top: 10px; right: -30px; width: 120px; height: 120px; border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--card-accent) 22%, transparent), transparent 70%); pointer-events: none; }
+.folder-card .launch { color: #0b1020; background: var(--card-accent); border-color: transparent; }
+.folder-card:hover .launch { filter: brightness(1.08); }
+.folder-status { color: var(--card-accent); }
+.folder-status::before { background: var(--card-accent); }
+.mini-icons { display: flex; align-items: center; }
+.mini-icon { width: 26px; height: 26px; display: grid; place-items: center; border-radius: 8px; margin-right: -6px;
+  color: var(--card-accent); background: color-mix(in srgb, var(--card-accent) 16%, #111a30); border: 1px solid #0b1020; }
+.mini-icon svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.mini-more { margin-left: 12px; font-size: 10px; font-weight: 800; color: #8e9abc; }
+.folder-back { display: inline-flex; align-items: center; gap: 6px; margin-bottom: 12px; text-decoration: none; color: #dedaff;
+  background: #7b6ae626; border: 1px solid #9687ff30; border-radius: 8px; padding: 7px 10px 7px 7px; font-size: 11px; font-weight: 800; transition: .18s ease; }
+.folder-back:hover { background: #8c7aff3d; color: #fff; }
+.folder-back[hidden] { display: none; }
+.folder-back svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; }

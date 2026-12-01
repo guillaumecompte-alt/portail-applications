@@ -54,3 +54,13 @@ Le portail est public : les URL des applications ajoutées au catalogue seront v
 ## À propos des URL
 
 Les quatre URL fournies utilisent `workers.dev`, domaine des déploiements Cloudflare Workers. Le choix initial mentionnait `pages.dev`; ce projet utilise pour l'instant les URL réelles que tu as communiquées. Si tu veux uniquement des URL `pages.dev`, il faudra d'abord confirmer que chaque application est aussi déployée via Cloudflare Pages.
+
+## Dossiers
+
+Les applications d'une même matière peuvent être rangées dans un dossier, affiché comme une carte sur la page d'accueil :
+
+1. déclarer le dossier dans `window.PORTAL_FOLDERS` (fin de `apps.js`) : `id`, `name`, `description`, `icon`, `accent` ;
+2. ajouter `folder: "<id>"` aux applications concernées.
+
+Le dossier s'ouvre à l'adresse `https://outilotheque.fr/#<id>` (par exemple `#maths`). La recherche parcourt toutes les applications, dossiers compris.
+
