@@ -115,6 +115,27 @@
     grid.hidden = cards.length === 0;
   }
 
+  // Animation d'entrée : les cartes apparaissent en cascade quand on change de vue
+  function animateView(intoFolder) {
+    const head = document.querySelector(".section-heading");
+    [grid, head].forEach(el => { el.classList.remove("view-enter", "folder-enter"); void el.offsetWidth; });
+    grid.querySelectorAll(".app-card").forEach((card, i) => card.style.setProperty("--i", Math.min(i, 12)));
+    grid.classList.add("view-enter");
+    if (intoFolder) { grid.classList.add("folder-enter"); head.classList.add("folder-enter"); }
+    clearTimeout(animateView.t);
+    animateView.t = setTimeout(() => [grid, head].forEach(el => el.classList.remove("view-enter", "folder-enter")), 1300);
+  }
+
+  // Clic sur un dossier : la carte s'ouvre, puis on affiche son contenu
+  grid.addEventListener("click", event => {
+    const card = event.target.closest(".folder-card");
+    if (!card || event.metaKey || event.ctrlKey || event.shiftKey) return;
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    event.preventDefault();
+    card.classList.add("opening");
+    setTimeout(() => { location.hash = card.getAttribute("href").slice(1); }, 260);
+  });
+
   function openFromHash(scroll) {
     const id = decodeURIComponent(location.hash.slice(1));
     const next = folderById.get(id) || null;
@@ -124,8 +145,10 @@
       category = "Toutes";
       filters.querySelectorAll(".filter").forEach(el => el.classList.toggle("active", el.dataset.category === category));
     }
+    const changed = next !== currentFolder;
     currentFolder = next;
     render();
+    if (changed && scroll) animateView(!!next);
     if (scroll) section.scrollIntoView({ behavior: "smooth", block: "start" });
   }
   window.addEventListener("hashchange", () => openFromHash(true));

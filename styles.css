@@ -164,3 +164,30 @@ h2 span { color: #737f9f; font-size: 11px; font-weight: 600; letter-spacing: .08
 .folder-back:hover { background: #8c7aff3d; color: #fff; }
 .folder-back[hidden] { display: none; }
 .folder-back svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; }
+
+/* Animations d'ouverture des dossiers */
+.folder-card.opening { animation: folder-open .26s cubic-bezier(.3,.7,.4,1) forwards; }
+.folder-card.opening .app-icon svg { animation: folder-icon .26s ease forwards; }
+@keyframes folder-open {
+  0% { transform: translateY(-4px) scale(1); }
+  45% { transform: translateY(-6px) scale(1.04); box-shadow: 0 0 0 3px color-mix(in srgb, var(--card-accent) 45%, transparent), 0 20px 50px color-mix(in srgb, var(--card-accent) 30%, transparent); }
+  100% { transform: scale(.96); opacity: .35; box-shadow: 0 0 0 1px color-mix(in srgb, var(--card-accent) 40%, transparent); }
+}
+@keyframes folder-icon { 50% { transform: scale(1.25) rotate(-8deg); } 100% { transform: scale(1.1); } }
+
+.view-enter .app-card { animation: card-in .45s cubic-bezier(.2,.75,.3,1) both; animation-delay: calc(var(--i, 0) * 55ms); }
+.folder-enter .app-card { animation-name: card-pop; animation-duration: .55s; }
+@keyframes card-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes card-pop {
+  0% { opacity: 0; transform: translateY(26px) scale(.92); }
+  60% { opacity: 1; transform: translateY(-3px) scale(1.01); }
+  100% { opacity: 1; transform: none; }
+}
+.section-heading.folder-enter h2, .section-heading.folder-enter .section-kicker, .section-heading.folder-enter .folder-back {
+  animation: head-in .45s cubic-bezier(.2,.75,.3,1) both; }
+.section-heading.folder-enter .section-kicker { animation-delay: 40ms; }
+.section-heading.folder-enter h2 { animation-delay: 90ms; }
+@keyframes head-in { from { opacity: 0; transform: translateX(-18px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .view-enter .app-card, .folder-card.opening, .folder-card.opening .app-icon svg, .section-heading.folder-enter * { animation: none !important; }
+}
