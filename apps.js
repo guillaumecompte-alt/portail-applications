@@ -8,6 +8,15 @@
  */
 window.PORTAL_APPS = [
   {
+    id: "circuits",
+    name: "Schémas électriques",
+    description: "Trace des circuits électriques sur une feuille à grands carreaux : générateur, lampes, interrupteurs, fils en angle droit. Export PNG prêt à coller dans Word.",
+    url: "https://circuits.outilotheque.fr/",
+    category: "Éducation",
+    icon: "circuit",
+    accent: "#ffcf5c"
+  },
+  {
     id: "calcul-litteral",
     name: "Calcul littéral",
     description: "Entraîne-toi sur téléphone à réduire, développer et factoriser avec un pavé de saisie adapté (x², y², parenthèses…) : 8 questions renouvelées à chaque session, 4 niveaux et une note sur 20 à la fin.",

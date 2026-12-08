@@ -4,6 +4,7 @@ Portail statique en HTML/CSS/JavaScript, prêt à être publié sur Cloudflare P
 
 ## Applications déjà renseignées
 
+- Schémas électriques — `https://circuits.outilotheque.fr/`
 - Calcul littéral — `https://calcul.outilotheque.fr/`
 - Calendrier de l'Avent — `https://calendrierdenoel.outilotheque.fr/`
 - Flashcards — `https://flashcards.outilotheque.fr/`
@@ -39,7 +40,7 @@ Ouvrir `apps.js`, puis ajouter un objet au tableau `window.PORTAL_APPS` :
 
 Catégories prises en charge par les filtres : `Éducation`, `Productivité`, `Création`. Une autre catégorie reste visible dans la grille, mais n'apparaît pas dans les filtres tant que le bouton correspondant n'est pas ajouté dans `index.html`.
 
-Icônes prévues : `trophy`, `calculator`, `qr`, `seats`, `record`, `book`, `car`, `circle`, `headphones`, `wheel`, `cards`, `calendar`, `default`.
+Icônes prévues : `trophy`, `calculator`, `qr`, `seats`, `record`, `book`, `car`, `circle`, `headphones`, `wheel`, `cards`, `calendar`, `circuit`, `default`.
 
 ## Déployer avec Cloudflare Pages et GitHub
 
