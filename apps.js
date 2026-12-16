@@ -8,6 +8,16 @@
  */
 window.PORTAL_APPS = [
   {
+    id: "rotations",
+    name: "Réviser les rotations",
+    description: "Quatre séries de 10 questions notées pour réviser les rotations : faire tourner une figure, tourner point par point, construire l'image sur quadrillage (90°) et sur quadrillage isométrique (60°, 120°, 180°), avec animation de la correction.",
+    url: "https://rotations.outilotheque.fr/",
+    folder: "maths",
+    category: "Éducation",
+    icon: "rotation",
+    accent: "#7f9cff"
+  },
+  {
     id: "dictees-amenagees",
     name: "Dictées aménagées",
     description: "Prépare des dictées à trous pour les élèves PAP ou DYS : trois orthographes proposées par mot, l'élève entoure la bonne et la recopie. Export PDF de la fiche élève et du corrigé.",
