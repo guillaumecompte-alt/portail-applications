@@ -8,6 +8,15 @@
  */
 window.PORTAL_APPS = [
   {
+    id: "dictees-amenagees",
+    name: "Dictées aménagées",
+    description: "Prépare des dictées à trous pour les élèves PAP ou DYS : trois orthographes proposées par mot, l'élève entoure la bonne et la recopie. Export PDF de la fiche élève et du corrigé.",
+    url: "https://dictee.outilotheque.fr/",
+    category: "Éducation",
+    icon: "dictation",
+    accent: "#9db5ff"
+  },
+  {
     id: "circuits",
     name: "Schémas électriques",
     description: "Trace des circuits électriques sur une feuille à grands carreaux : générateur, lampes, interrupteurs, fils en angle droit. Export PNG prêt à coller dans Word.",

@@ -4,6 +4,7 @@ Portail statique en HTML/CSS/JavaScript, prêt à être publié sur Cloudflare P
 
 ## Applications déjà renseignées
 
+- Dictées aménagées — `https://dictee.outilotheque.fr/`
 - Schémas électriques — `https://circuits.outilotheque.fr/`
 - Calcul littéral — `https://calcul.outilotheque.fr/`
 - Calendrier de l'Avent — `https://calendrierdenoel.outilotheque.fr/`
